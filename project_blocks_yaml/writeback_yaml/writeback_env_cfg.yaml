@@ -1,0 +1,19 @@
+uvmf:
+  environments:
+    "writeback":
+      imports:
+        - name: lc3_prediction_pkg
+      agents:
+        - { name: "writeback_in_agent",  type: "writeback_in",  initiator_responder: "INITIATOR"  }
+        - { name: "writeback_out_agent", type: "writeback_out", initiator_responder: "RESPONDER"  }
+      analysis_components:
+        - { name: "predictor", type: "writeback_predictor" }
+        - { name: "coverage",  type: "writeback_coverage"  }
+      scoreboards:
+        - { name: "scoreboard", sb_type: "uvmf_in_order_race_scoreboard", trans_type: "writeback_out_transaction" }
+      tlm_connections:
+        - { driver: "writeback_in_agent.monitored_ap",   receiver: "predictor.writeback_in_agent_ae" }
+        - { driver: "writeback_in_agent.monitored_ap",   receiver: "coverage.writeback_in_ae" }
+        - { driver: "writeback_out_agent.monitored_ap",  receiver: "scoreboard.actual_analysis_export" }
+        - { driver: "writeback_out_agent.monitored_ap",  receiver: "coverage.writeback_out_ae" }
+        - { driver: "predictor.writeback_out_ap",        receiver: "scoreboard.expected_analysis_export" }

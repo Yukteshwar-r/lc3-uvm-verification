@@ -1,0 +1,22 @@
+uvmf:
+  interfaces:
+    control_in:
+      clock: "clock"
+      reset: "reset"
+      reset_assertion_level: "True"   
+      ports:
+        - { name: complete_data,  dir: output, width: "1" }
+        - { name: complete_instr, dir: output, width: "1" }
+        - { name: psr,            dir: output, width: "3" }
+        - { name: IR,             dir: output, width: "16" }
+        - { name: IR_Exec,        dir: output, width: "16" }
+        - { name: IMem_dout,      dir: output, width: "16" }
+        - { name: NZP,            dir: output, width: "3" }
+      transaction_vars:
+        - { name: complete_data,  type: "bit",         isrand: "False" }
+        - { name: complete_instr, type: "bit",         isrand: "False" }
+        - { name: IR,             type: "bit[15:0]",   isrand: "False" }
+        - { name: psr,            type: "bit[2:0]",    isrand: "False" }
+        - { name: IR_Exec,        type: "bit[15:0]",   isrand: "False" }
+        - { name: IMem_dout,      type: "bit[15:0]",   isrand: "False" }
+        - { name: NZP,            type: "bit[2:0]",    isrand: "False" }

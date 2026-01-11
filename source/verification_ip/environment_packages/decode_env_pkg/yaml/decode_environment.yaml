@@ -1,0 +1,49 @@
+uvmf:
+  environments:
+    decode:
+      agents:
+      - initiator_responder: INITIATOR
+        name: decode_in_agent
+        type: decode_in
+      - initiator_responder: RESPONDER
+        name: decode_out_agent
+        type: decode_out
+      analysis_components:
+      - name: predictor
+        parameters: []
+        type: decode_predictor
+      - name: coverage
+        parameters: []
+        type: decode_coverage
+      analysis_exports: []
+      analysis_ports: []
+      config_constraints: []
+      config_vars: []
+      existing_library_component: 'True'
+      hvl_pkg_parameters: []
+      imports:
+      - name: lc3_prediction_pkg
+      non_uvmf_components: []
+      parameters: []
+      qvip_memory_agents: []
+      scoreboards:
+      - name: scoreboard
+        sb_type: uvmf_in_order_race_scoreboard
+        trans_type: decode_out_transaction
+      subenvs: []
+      tlm_connections:
+      - driver: decode_in_agent.monitored_ap
+        receiver: predictor.analysis_export
+        validate: 'True'
+      - driver: decode_in_agent.monitored_ap
+        receiver: coverage.decode_in_ae
+        validate: 'True'
+      - driver: decode_out_agent.monitored_ap
+        receiver: scoreboard.actual_analysis_export
+        validate: 'True'
+      - driver: decode_out_agent.monitored_ap
+        receiver: coverage.decode_out_ae
+        validate: 'True'
+      - driver: predictor.analysis_port
+        receiver: scoreboard.expected_analysis_export
+        validate: 'True'

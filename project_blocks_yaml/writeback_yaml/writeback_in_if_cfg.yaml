@@ -1,0 +1,27 @@
+uvmf:
+  interfaces:
+    "writeback_in":
+      clock: "clock"
+      reset: "reset"
+      reset_assertion_level: "True"
+      veloce_ready: "True"
+      ports:
+        - { name: "aluout",             width: "16", dir: "output", reset_value: "1'b1" }
+        - { name: "W_control",          width: "2",  dir: "output", reset_value: "1'b1" }
+        - { name: "pcout",              width: "16", dir: "output", reset_value: "1'b1" }
+        - { name: "memout",             width: "16", dir: "output", reset_value: "1'b1" }
+        - { name: "dr",                 width: "3",  dir: "output", reset_value: "1'b1" }
+        - { name: "sr1",                width: "3",  dir: "output", reset_value: "1'b1" }
+        - { name: "sr2",                width: "3",  dir: "output", reset_value: "1'b1" }
+        - { name: "enable_writeback",   width: "1",  dir: "output", reset_value: "1'b1" }
+        - { name: "npc",                width: "16", dir: "output", reset_value: "1'b1" }
+      transaction_vars:
+        - { name: "aluout",             type: "bit [15:0]",  isrand: "False", iscompare: "True" }
+        - { name: "W_Control_out",      type: "bit [1:0]",   isrand: "False", iscompare: "True" }
+        - { name: "pcout",              type: "bit [15:0]",  isrand: "False", iscompare: "True" }
+        - { name: "memout",             type: "bit [15:0]",  isrand: "False", iscompare: "True" }
+        - { name: "dr",                 type: "bit [2:0]",   isrand: "False", iscompare: "True" }
+        - { name: "sr1",                type: "bit [2:0]",   isrand: "False", iscompare: "True" }
+        - { name: "sr2",                type: "bit [2:0]",   isrand: "False", iscompare: "True" }
+        - { name: "enable_writeback",   type: "bit",         isrand: "False", iscompare: "True" }
+        - { name: "npc",                type: "bit [15:0]",  isrand: "False", iscompare: "True" }

@@ -1,0 +1,14 @@
+uvmf:
+  util_components:
+    "decode_predictor" :
+      type: "predictor"
+      analysis_exports :
+        - { name: "analysis_export", type: "decode_in_transaction" }
+      analysis_ports :
+        - { name: "analysis_port", type: "decode_out_transaction" }
+    "decode_coverage" :
+      type: "coverage"
+      analysis_exports:
+        - { name: "decode_in_ae",  type: "decode_in_transaction" }
+        - { name: "decode_out_ae", type: "decode_out_transaction" }
+        

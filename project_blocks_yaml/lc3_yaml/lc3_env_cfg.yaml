@@ -1,0 +1,14 @@
+uvmf:
+  environments:
+    "lc3":
+      agents:
+      - { initiator_responder: RESPONDER, name: "imem_agent", type: "imem" }
+      - { initiator_responder: RESPONDER, name: "dmem_agent", type: "dmem" }
+      scoreboards: []
+      subenvs:
+      - { name: "fetch_environment", type: "fetch" }
+      - { name: "decode_environment", type: "decode" }
+      - { name: "execute_environment", type: "execute" }
+      - { name: "writeback_environment", type: "writeback" }
+      - { name: "memaccess_environment", type: "memaccess" }
+      - { name: "control_environment", type: "control" }

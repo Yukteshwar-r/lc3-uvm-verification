@@ -1,0 +1,37 @@
+uvmf:
+  interfaces:
+    "execute_in":
+      clock: "clock"
+      reset: "reset"
+      reset_assertion_level: "True"
+      parameters:
+        - { name: "DATA_WIDTH", type: "int", value: "16" }
+        - { name: "ADDR_WIDTH", type: "int", value: "16" }
+      ports: 
+        - { name: "E_control",      width: "6",           dir: "output", reset_value: "1'b0" }
+        - { name: "IR",             width: "ADDR_WIDTH",  dir: "output", reset_value: "1'b0" }
+        - { name: "npc_in",         width: "ADDR_WIDTH",  dir: "output", reset_value: "1'b0" }
+        - { name: "bypass_alu_1",   width: "1",           dir: "output", reset_value: "1'b0" }
+        - { name: "bypass_alu_2",   width: "1",           dir: "output", reset_value: "1'b0" }
+        - { name: "bypass_mem_1",   width: "1",           dir: "output", reset_value: "1'b0" }
+        - { name: "bypass_mem_2",   width: "1",           dir: "output", reset_value: "1'b0" }
+        - { name: "VSR1",           width: "DATA_WIDTH",  dir: "output", reset_value: "1'b0" }
+        - { name: "VSR2",           width: "DATA_WIDTH",  dir: "output", reset_value: "1'b0" }
+        - { name: "W_Control_in",   width: "2",           dir: "output", reset_value: "1'b0" }
+        - { name: "Mem_Control_in", width: "1",           dir: "output", reset_value: "1'b0" }
+        - { name: "enable_execute", width: "1",           dir: "output", reset_value: "1'b0" }
+        - { name: "Mem_Bypass_Val", width: "DATA_WIDTH",  dir: "output", reset_value: "1'b0" }
+      transaction_vars:
+        - { name: "E_control",        type: "bit [5:0]",             isrand: "True", iscompare: "True" }
+        - { name: "IR",               type: "bit [ADDR_WIDTH-1:0]",  isrand: "True", iscompare: "True" }
+        - { name: "npc_in",           type: "bit [ADDR_WIDTH-1:0]",  isrand: "True", iscompare: "True" }
+        - { name: "bypass_alu_1",     type: "bit",                   isrand: "True", iscompare: "True" }
+        - { name: "bypass_alu_2",     type: "bit",                   isrand: "True", iscompare: "True" }
+        - { name: "bypass_mem_1",     type: "bit",                   isrand: "True", iscompare: "True" }
+        - { name: "bypass_mem_2",     type: "bit",                   isrand: "True", iscompare: "True" }
+        - { name: "VSR1",             type: "bit [DATA_WIDTH-1:0]",  isrand: "True", iscompare: "True" }
+        - { name: "VSR2",             type: "bit [DATA_WIDTH-1:0]",  isrand: "True", iscompare: "True" }
+        - { name: "W_Control_in",     type: "bit [1:0]",             isrand: "True", iscompare: "True" }
+        - { name: "Mem_Control_in",   type: "bit",                   isrand: "True", iscompare: "True" }
+        - { name: "enable_execute",   type: "bit",                   isrand: "True", iscompare: "True" }
+        - { name: "Mem_Bypass_Val",   type: "bit [DATA_WIDTH-1:0]",  isrand: "True", iscompare: "True" }

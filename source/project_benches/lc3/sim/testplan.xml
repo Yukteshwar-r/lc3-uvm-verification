@@ -1,0 +1,769 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Author>Sachin Saravana Kumar</Author>
+  <LastAuthor>Sachin Saravana Kumar</LastAuthor>
+  <Created>2025-12-02T04:52:23Z</Created>
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>7305</WindowHeight>
+  <WindowWidth>21360</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Arial" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s62">
+   <Font ss:FontName="Arial" ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s67">
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="-------------------------------">
+  <Table ss:ExpandedColumnCount="13" ss:ExpandedRowCount="60" x:FullColumns="1"
+   x:FullRows="1" ss:DefaultColumnWidth="66" ss:DefaultRowHeight="15.75">
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="String">#</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Section</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Description</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Link</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Type</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Weight</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Goal</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Owner</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Manager</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Priority</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Base Transaction</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Basic transaction field coverage</Data></Cell>
+    <Cell ss:Index="6" ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s62"><Data ss:Type="String">yramesh</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1.01</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Instruction Type</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify all instruction types are observed</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">imem_transaction_cg::instr_type</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">yramesh</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1.02</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Dest Register</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify all DR values (0-7)</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">imem_transaction_cg::DR</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">yramesh</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1.03</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Source Reg 1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify all SR1 values (0-7)</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">imem_transaction_cg::SR1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">yramesh</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1.04</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Source Reg 2</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify all SR2 values (0-7)</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">imem_transaction_cg::SR2</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">yramesh</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1.05</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Immediate 5</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify all IMM5 values</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">imem_transaction_cg::IMM5</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">yramesh</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1.06</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">PC Offset 9</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify all PCoffset9 values</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">imem_transaction_cg::PCoffset9</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">yramesh</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1.07</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">PC Offset 6</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify all PCoffset6 values</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">imem_transaction_cg::PCoffset6</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">yramesh</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1.08</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Base Register</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify all BaseR values</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">imem_transaction_cg::BaseR</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">yramesh</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1.0900000000000001</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">NZP Flags</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify all NZP combinations</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">imem_transaction_cg::NZP</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">yramesh</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1.1000000000000001</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">PC Value</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify Program Counter values</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">imem_transaction_cg::PC</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">yramesh</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1.1100000000000001</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Read Signal</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify instruction memory read signal</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">imem_transaction_cg::instrmem_rd</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">yramesh</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1.1200000000000001</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Instr Dout</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify instruction data out values</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">imem_transaction_cg::Instr_dout</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">yramesh</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1.1299999999999999</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Complete Instr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify complete instruction word</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">imem_transaction_cg::complete_instr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">yramesh</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ALU Ops (ADD/AND)</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Coverage for Arithmetic Logic Unit</Data></Cell>
+    <Cell ss:Index="6" ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s62"><Data ss:Type="String">ssarava8</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">2.0099999999999998</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">IMM Operations</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify ADD and AND opcodes</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">add_and_ops_cg::cp_imm_alu_ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ssarava8</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">2.02</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">IMM Bit (High)</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify bit 5 is 1 for Immediate ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">add_and_ops_cg::cp_imm_alu_ops_imm_bit</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ssarava8</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">2.0299999999999998</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">IMM Bit (Low)</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify bit 5 is 0 for Register ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">add_and_ops_cg::cp_reg_alu_ops_imm_bit</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ssarava8</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">2.04</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ALU Dest Reg</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify Destination Register for ADD/AND</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">add_and_ops_cg::cp_alu_ops_dr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ssarava8</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">2.0499999999999998</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ALU Source 1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify Source Register 1 for ADD/AND</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">add_and_ops_cg::cp_imm_alu_ops_sr1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ssarava8</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">2.06</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ALU Source 2</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify Source Register 2 for Reg ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">add_and_ops_cg::cp_imm_alu_ops_sr2</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ssarava8</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">2.0699999999999998</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Padding</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify padding bits [4:3] are 00</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">add_and_ops_cg::cp_reg_alu_ops_padding</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ssarava8</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">2.08</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">IMM Value</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify Immediate value (5 bits)</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">add_and_ops_cg::cp_imm_alu_ops_imm_val</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ssarava8</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">2.09</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross IMM Ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross check ADD/AND with Imm val, DR, SR1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">add_and_ops_cg::cross_imm_alu_ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">cross</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ssarava8</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">2.1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross Reg Ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross check ADD/AND with SR2, DR, SR1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">add_and_ops_cg::cross_reg_alu_ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">cross</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ssarava8</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">NOT Operations</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Coverage for Bitwise NOT</Data></Cell>
+    <Cell ss:Index="6" ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">3.01</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">NOT Opcode</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify NOT opcode occurrence</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">not_cg::cp_not_op</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">3.02</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">NOT Dest Reg</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify Destination Register for NOT</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">not_cg::cp_not_op_dr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">3.03</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">NOT Source 1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify Source Register 1 for NOT</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">not_cg::cp_not_op_sr1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">3.04</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">NOT Padding</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify padding bits are all 1s</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">not_cg::cp_not_op_padding</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">3.05</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross NOT Ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross check NOT op with DR, SR1, Padding</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">not_cg::cross_not_ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">cross</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Load Operations</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Coverage for LD, LDI, LDR, LEA</Data></Cell>
+    <Cell ss:Index="6" ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">4.01</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">LD/LDI/LEA Ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify LD, LDI, LEA opcodes</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">loads_cg::cp_ld_ldi_lea_ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">4.0199999999999996</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">LDR Opcode</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify LDR opcode</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">loads_cg::cp_ldr_op</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">4.03</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Load Dest Reg</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify DR for all load types</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">loads_cg::cp_loads_dr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">4.04</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">LDR Base Reg</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify BaseR for LDR instruction</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">loads_cg::cp_ldr_base_r</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">4.05</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">PC Offset 9</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify offset9 for LD, LDI, LEA</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">loads_cg::cp_pc_offset_9</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">4.0599999999999996</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">PC Offset 6</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify offset6 for LDR</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">loads_cg::cp_pc_offset_6</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">4.07</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross LD/LDI/LEA</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross check Op, DR, and PCoffset9</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">loads_cg::cross_ld_ldi_lea_ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">cross</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">4.08</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross LDR</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross check LDR, DR, BaseR, PCoffset6</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">loads_cg::cross_ldr_ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">cross</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">vsagar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Store Operations</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Coverage for ST, STI, STR</Data></Cell>
+    <Cell ss:Index="6" ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s67"><Data ss:Type="String">rsangar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:Index="13" ss:StyleID="s67"/>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">5.01</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">ST/STI Ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify ST, STI opcodes</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">stores_cg::cp_st_sti_ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">rsangar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">5.0199999999999996</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">STR Opcode</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify STR opcode</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">stores_cg::cp_str_op</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">rsangar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">5.03</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Store Source Reg</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify SR for all store types</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">stores_cg::cp_stores_sr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">rsangar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">5.04</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">STR Base Reg</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify BaseR for STR instruction</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">stores_cg::cp_str_base_r</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">rsangar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">5.05</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">PC Offset 9</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify offset9 for ST, STI</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">stores_cg::cp_st_sti_offset_9</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">rsangar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">5.0599999999999996</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">PC Offset 6</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify offset6 for STR</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">stores_cg::cp_str_offset_6</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">rsangar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">5.07</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross ST/STI</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross check Op, SR, and PCoffset9</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">stores_cg::cross_st_sti_ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">cross</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">rsangar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">5.08</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross STR</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross check STR, SR, BaseR, PCoffset6</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">stores_cg::cross_str_ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">cross</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">rsangar</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Control Ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Coverage for BR, JMP</Data></Cell>
+    <Cell ss:Index="6" ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:Index="8" ss:StyleID="s62"><Data ss:Type="String">waraulst</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">6.01</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">BR Opcode</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify BR opcode</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">control_cg::cp_br_op</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">waraulst</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">6.02</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">JMP Opcode</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify JMP opcode</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">control_cg::cp_jmp_op</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">waraulst</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">6.03</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">NZP Condition</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify all NZP condition codes</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">control_cg::cp_nzp</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">waraulst</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">6.04</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">JMP Padding 3</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify 3-bit padding is 0</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">control_cg::cp_jmp_padding_3</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">waraulst</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">6.05</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">BR Offset 9</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify PC offset 9 for BR</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">control_cg::cp_br_pc_offset_9</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">waraulst</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">6.06</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">JMP Base Reg</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify Base Register for JMP</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">control_cg::cp_jmp_base_r</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">waraulst</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">6.07</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">JMP Padding 6</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Verify 6-bit padding is 0</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">control_cg::cp_jmp_padding_6</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">coverpoint</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">waraulst</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">6.08</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross BR</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross check BR, NZP, PCoffset9</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">control_cg::cross_br_ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">cross</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">waraulst</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">6.09</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross JMP</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Cross check JMP, BaseR, Padding</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">control_cg::cross_jmp_ops</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">cross</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">100</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">waraulst</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="String">Mgr</Data></Cell>
+    <Cell ss:StyleID="s62"><Data ss:Type="Number">1</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Margin="0.3"/>
+    <Footer x:Margin="0.3"/>
+    <PageMargins x:Bottom="0.75" x:Left="0.7" x:Right="0.7" x:Top="0.75"/>
+   </PageSetup>
+   <Unsynced/>
+   <NoSummaryRowsBelowDetail/>
+   <NoSummaryColumnsRightDetail/>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>29</ActiveRow>
+     <ActiveCol>13</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>

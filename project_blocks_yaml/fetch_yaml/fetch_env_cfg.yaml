@@ -1,0 +1,20 @@
+uvmf:
+  environments:
+    "fetch":
+      imports:
+        - name: lc3_prediction_pkg
+      agents:
+        - { name: "fetch_in_agent",   type: "fetch_in",   initiator_responder: "INITIATOR" }
+        - { name: "fetch_out_agent",  type: "fetch_out",  initiator_responder: "RESPONDER" }
+      analysis_components:
+        - { name: "predictor", type: "fetch_predictor" }
+        - { name: "coverage",  type: "fetch_coverage" }
+      scoreboards:
+        - { name: "scoreboard", sb_type: "uvmf_in_order_race_scoreboard", trans_type: "fetch_out_transaction" }
+      tlm_connections:
+        - { driver: "fetch_in_agent.monitored_ap",  receiver: "predictor.analysis_export" }
+        - { driver: "fetch_in_agent.monitored_ap",  receiver: "coverage.fetch_in_ae" }
+        - { driver: "fetch_out_agent.monitored_ap", receiver: "scoreboard.actual_analysis_export" }
+        - { driver: "fetch_out_agent.monitored_ap", receiver: "coverage.fetch_out_ae" }
+        - { driver: "predictor.analysis_port",      receiver: "scoreboard.expected_analysis_export" }
+

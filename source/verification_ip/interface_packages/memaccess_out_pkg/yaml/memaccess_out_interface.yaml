@@ -1,0 +1,72 @@
+uvmf:
+  interfaces:
+    memaccess_out:
+      clock: clock
+      config_constraints: []
+      config_vars: []
+      existing_library_component: 'True'
+      gen_inbound_streaming_driver: 'False'
+      hdl_pkg_parameters: []
+      hdl_typedefs:
+      - name: memout_t
+        type: bit [15:0]
+      - name: mem_word_t
+        type: bit [15:0]
+      hvl_pkg_parameters: []
+      hvl_typedefs: []
+      parameters:
+      - name: MEMOUT_WIDTH
+        type: int
+        value: '16'
+      - name: MEM_DATA_WIDTH
+        type: int
+        value: '16'
+      - name: MEM_ADDR_WIDTH
+        type: int
+        value: '16'
+      ports:
+      - dir: input
+        name: Data_addr
+        reset_value: '''bz'
+        width: MEM_ADDR_WIDTH
+      - dir: input
+        name: Data_din
+        reset_value: '''bz'
+        width: MEM_DATA_WIDTH
+      - dir: input
+        name: Data_rd
+        reset_value: '''bz'
+        width: '1'
+      - dir: input
+        name: memout
+        reset_value: '''bz'
+        width: MEMOUT_WIDTH
+      reset: reset
+      reset_assertion_level: 'True'
+      transaction_constraints: []
+      transaction_vars:
+      - comment: ''
+        iscompare: 'True'
+        isrand: 'False'
+        name: memout
+        type: memout_t
+        unpacked_dimension: ''
+      - comment: ''
+        iscompare: 'True'
+        isrand: 'False'
+        name: Data_addr
+        type: mem_word_t
+        unpacked_dimension: ''
+      - comment: ''
+        iscompare: 'True'
+        isrand: 'False'
+        name: Data_din
+        type: mem_word_t
+        unpacked_dimension: ''
+      - comment: ''
+        iscompare: 'True'
+        isrand: 'False'
+        name: Data_rd
+        type: bit
+        unpacked_dimension: ''
+      use_dpi_link: 'False'

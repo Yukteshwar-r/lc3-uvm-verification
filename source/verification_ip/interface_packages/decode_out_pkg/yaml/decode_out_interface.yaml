@@ -1,0 +1,75 @@
+uvmf:
+  interfaces:
+    decode_out:
+      clock: clock
+      config_constraints: []
+      config_vars: []
+      existing_library_component: 'True'
+      gen_inbound_streaming_driver: 'False'
+      hdl_pkg_parameters: []
+      hdl_typedefs: []
+      hvl_pkg_parameters: []
+      hvl_typedefs: []
+      parameters:
+      - name: DATA_WIDTH
+        type: int
+        value: '16'
+      - name: ADDR_WIDTH
+        type: int
+        value: '16'
+      ports:
+      - dir: input
+        name: IR
+        reset_value: 1'b0
+        width: ADDR_WIDTH
+      - dir: input
+        name: npc_out
+        reset_value: 1'b0
+        width: ADDR_WIDTH
+      - dir: input
+        name: E_control
+        reset_value: 1'b0
+        width: '6'
+      - dir: input
+        name: W_control
+        reset_value: 1'b0
+        width: '2'
+      - dir: input
+        name: Mem_control
+        reset_value: 1'b0
+        width: '1'
+      reset: reset
+      reset_assertion_level: 'True'
+      transaction_constraints: []
+      transaction_vars:
+      - comment: ''
+        iscompare: 'True'
+        isrand: 'True'
+        name: IR
+        type: bit [ADDR_WIDTH-1:0]
+        unpacked_dimension: ''
+      - comment: ''
+        iscompare: 'True'
+        isrand: 'True'
+        name: npc_out
+        type: bit [ADDR_WIDTH-1:0]
+        unpacked_dimension: ''
+      - comment: ''
+        iscompare: 'True'
+        isrand: 'True'
+        name: E_control
+        type: bit [5:0]
+        unpacked_dimension: ''
+      - comment: ''
+        iscompare: 'True'
+        isrand: 'True'
+        name: W_control
+        type: bit [1:0]
+        unpacked_dimension: ''
+      - comment: ''
+        iscompare: 'True'
+        isrand: 'True'
+        name: Mem_control
+        type: bit
+        unpacked_dimension: ''
+      use_dpi_link: 'False'

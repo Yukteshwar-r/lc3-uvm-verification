@@ -1,0 +1,31 @@
+uvmf:
+  interfaces:
+    "execute_out":
+      clock: "clock"
+      reset: "reset"
+      reset_assertion_level: "True"
+      parameters:
+        - { name: "DATA_WIDTH", type: "int", value: "16" }
+        - { name: "ADDR_WIDTH", type: "int", value: "16" }
+      ports: 
+        - { name: "W_Control_out",    width: "2",           dir: "input", reset_value: "1'b0" }
+        - { name: "Mem_Control_out",  width: "1",           dir: "input", reset_value: "1'b0" }
+        - { name: "aluout",           width: "DATA_WIDTH",  dir: "input", reset_value: "1'b0" }
+        - { name: "pcout",            width: "ADDR_WIDTH",  dir: "input", reset_value: "1'b0" }
+        - { name: "dr",               width: "3",           dir: "input", reset_value: "1'b0" }
+        - { name: "sr1",              width: "3",           dir: "input", reset_value: "1'b0" }
+        - { name: "sr2",              width: "3",           dir: "input", reset_value: "1'b0" }
+        - { name: "IR_Exec",          width: "ADDR_WIDTH",  dir: "input", reset_value: "1'b0" }
+        - { name: "NZP",              width: "3",           dir: "input", reset_value: "1'b0" }
+        - { name: "M_Data",           width: "DATA_WIDTH",  dir: "input", reset_value: "1'b0" }
+      transaction_vars:
+        - { name: "W_Control_out",    type: "bit [1:0]",             isrand: "True", iscompare: "True" }
+        - { name: "Mem_Control_out",  type: "bit",                   isrand: "True", iscompare: "True" }
+        - { name: "aluout",           type: "bit [DATA_WIDTH-1:0]",  isrand: "True", iscompare: "True" }
+        - { name: "pcout",            type: "bit [ADDR_WIDTH-1:0]",  isrand: "True", iscompare: "True" }
+        - { name: "dr",               type: "bit [2:0]",             isrand: "True", iscompare: "True" }
+        - { name: "sr1",              type: "bit [2:0]",             isrand: "True", iscompare: "True" }
+        - { name: "sr2",              type: "bit [2:0]",             isrand: "True", iscompare: "True" }
+        - { name: "IR_Exec",          type: "bit [ADDR_WIDTH-1:0]",  isrand: "True", iscompare: "True" }
+        - { name: "NZP",              type: "bit [2:0]",             isrand: "True", iscompare: "True" }
+        - { name: "M_Data",           type: "bit [DATA_WIDTH-1:0]",  isrand: "True", iscompare: "True" }

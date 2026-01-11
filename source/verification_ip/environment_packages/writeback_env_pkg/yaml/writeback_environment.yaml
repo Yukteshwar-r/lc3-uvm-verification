@@ -1,0 +1,49 @@
+uvmf:
+  environments:
+    writeback:
+      agents:
+      - initiator_responder: INITIATOR
+        name: writeback_in_agent
+        type: writeback_in
+      - initiator_responder: RESPONDER
+        name: writeback_out_agent
+        type: writeback_out
+      analysis_components:
+      - name: predictor
+        parameters: []
+        type: writeback_predictor
+      - name: coverage
+        parameters: []
+        type: writeback_coverage
+      analysis_exports: []
+      analysis_ports: []
+      config_constraints: []
+      config_vars: []
+      existing_library_component: 'True'
+      hvl_pkg_parameters: []
+      imports:
+      - name: lc3_prediction_pkg
+      non_uvmf_components: []
+      parameters: []
+      qvip_memory_agents: []
+      scoreboards:
+      - name: scoreboard
+        sb_type: uvmf_in_order_race_scoreboard
+        trans_type: writeback_out_transaction
+      subenvs: []
+      tlm_connections:
+      - driver: writeback_in_agent.monitored_ap
+        receiver: predictor.writeback_in_agent_ae
+        validate: 'True'
+      - driver: writeback_in_agent.monitored_ap
+        receiver: coverage.writeback_in_ae
+        validate: 'True'
+      - driver: writeback_out_agent.monitored_ap
+        receiver: scoreboard.actual_analysis_export
+        validate: 'True'
+      - driver: writeback_out_agent.monitored_ap
+        receiver: coverage.writeback_out_ae
+        validate: 'True'
+      - driver: predictor.writeback_out_ap
+        receiver: scoreboard.expected_analysis_export
+        validate: 'True'

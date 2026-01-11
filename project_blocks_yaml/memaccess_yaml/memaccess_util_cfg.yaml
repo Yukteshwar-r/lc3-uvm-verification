@@ -1,0 +1,13 @@
+uvmf:
+  util_components:
+    "memaccess_predictor" :
+      type: "predictor"
+      analysis_exports :
+        - { name: "analysis_export", type: "memaccess_in_transaction" }
+      analysis_ports :
+        - { name: "analysis_port", type: "memaccess_out_transaction" }
+    "memaccess_coverage" :
+      type: "coverage"
+      analysis_exports:
+        - { name: "memaccess_in_ae",  type: "memaccess_in_transaction" }
+        - { name: "memaccess_out_ae", type: "memaccess_out_transaction" }

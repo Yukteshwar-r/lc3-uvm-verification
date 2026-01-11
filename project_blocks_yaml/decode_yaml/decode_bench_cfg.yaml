@@ -1,0 +1,8 @@
+uvmf:
+  benches:
+    "decode" :
+      top_env: "decode"
+      clock_half_period: "6ns"
+      clock_phase_offset: "21ns"
+      reset_assertion_level: "True"
+      reset_duration: "250ns"

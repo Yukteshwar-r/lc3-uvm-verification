@@ -1,0 +1,19 @@
+uvmf:
+  interfaces:
+    "decode_in":
+      clock: "clock"
+      reset: "reset"
+      reset_assertion_level: "True"
+      parameters:
+        - { name: "DATA_WIDTH", type: "int", value: "16" }
+        - { name: "ADDR_WIDTH", type: "int", value: "16" }
+      ports: 
+        - { name: "Instr_dout",     width: "DATA_WIDTH",  dir: "output", reset_value: "1'b0" }
+        - { name: "npc_in",         width: "ADDR_WIDTH",  dir: "output", reset_value: "1'b0" }
+        - { name: "psr",            width: "3",           dir: "output", reset_value: "3'b0" }
+        - { name: "enable_decode",  width: "1",           dir: "output", reset_value: "1'b0" }
+      transaction_vars:
+        - { name: "Instr_dout",       type: "bit [DATA_WIDTH-1:0]",  isrand: "True", iscompare: "True" }
+        - { name: "npc_in",           type: "bit [ADDR_WIDTH-1:0]",  isrand: "True", iscompare: "True" }
+        - { name: "psr",              type: "bit [2:0]",             isrand: "True", iscompare: "True" }
+        - { name: "enable_decode",    type: "bit",                   isrand: "True", iscompare: "True" }

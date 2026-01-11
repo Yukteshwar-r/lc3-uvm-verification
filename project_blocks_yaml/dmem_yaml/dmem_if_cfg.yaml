@@ -1,0 +1,21 @@
+uvmf:
+  interfaces:
+    dmem:
+      clock: clk
+      reset: rst
+      reset_assertion_level: "True"
+      parameters:
+        - { name: MEM_ADDR_WIDTH, type: int, value: "16" }
+        - { name: MEM_DATA_WIDTH, type: int, value: "16" }
+      ports:
+        - { name: complete_data, width: "1",               dir: output, reset_value: "'bz" }
+        - { name: Data_dout,     width: "MEM_DATA_WIDTH",  dir: output, reset_value: "'bz" }
+        - { name: Data_din,      width: "MEM_DATA_WIDTH",  dir: input,  reset_value: "'bz" }
+        - { name: Data_rd,       width: "1",               dir: input,  reset_value: "'bz" }
+        - { name: Data_addr,     width: "MEM_ADDR_WIDTH",  dir: input,  reset_value: "'bz" }
+      transaction_vars:
+        - { name: "complete_data",  type: "bit",                      isrand: "True",  iscompare: "False" }
+        - { name: "Data_dout",      type: "bit [MEM_DATA_WIDTH-1:0]", isrand: "True",  iscompare: "False" }
+        - { name: "Data_din",       type: "bit [MEM_DATA_WIDTH-1:0]", isrand: "False", iscompare: "False" }
+        - { name: "Data_rd",        type: "bit",                      isrand: "False", iscompare: "False" }
+        - { name: "Data_addr",      type: "bit [MEM_ADDR_WIDTH-1:0]", isrand: "False", iscompare: "False" }

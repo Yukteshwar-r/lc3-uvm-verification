@@ -1,0 +1,19 @@
+uvmf:
+  environments:
+    "decode" :
+      imports:
+        - name: lc3_prediction_pkg
+      agents :
+        - { name: "decode_in_agent",  type: "decode_in",  initiator_responder: "INITIATOR" }
+        - { name: "decode_out_agent", type: "decode_out", initiator_responder: "RESPONDER" }
+      analysis_components :
+        - { name: "predictor",  type: "decode_predictor" }
+        - { name: "coverage",   type: "decode_coverage" }
+      scoreboards : 
+        - { name: "scoreboard", sb_type: "uvmf_in_order_race_scoreboard", trans_type: "decode_out_transaction" }
+      tlm_connections :
+        - { driver: "decode_in_agent.monitored_ap",   receiver: "predictor.analysis_export" }
+        - { driver: "decode_in_agent.monitored_ap",   receiver: "coverage.decode_in_ae" }
+        - { driver: "decode_out_agent.monitored_ap",  receiver: "scoreboard.actual_analysis_export" }
+        - { driver: "decode_out_agent.monitored_ap",  receiver: "coverage.decode_out_ae" }
+        - { driver: "predictor.analysis_port",        receiver: "scoreboard.expected_analysis_export" }

@@ -1,0 +1,13 @@
+uvmf:
+  util_components:
+    "fetch_predictor":
+      type: "predictor"
+      analysis_exports:
+        - { name: "analysis_export", type: "fetch_in_transaction" }
+      analysis_ports:
+        - { name: "analysis_port", type: "fetch_out_transaction" }
+    "fetch_coverage" :
+      type: "coverage"
+      analysis_exports:
+        - { name: "fetch_in_ae",  type: "fetch_in_transaction" }
+        - { name: "fetch_out_ae", type: "fetch_out_transaction" }

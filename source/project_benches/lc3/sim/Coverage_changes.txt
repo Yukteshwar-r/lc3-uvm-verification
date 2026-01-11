@@ -1,0 +1,99 @@
+
+## Files Modified
+
+### 1. `/verification_ip/interface_packages/imem_pkg/src/imem_transaction_coverage.svh`
+
+**Changes Made:**
+- **Added new covergroups** (matching completed project structure):
+  - `add_and_ops_cg` - Cross-coverage for ADD and AND operations (immediate and register modes)
+  - `not_cg` - Cross-coverage for NOT operations
+  - `loads_cg` - Cross-coverage for load operations (LD, LDI, LEA, LDR)
+  - `stores_cg` - Cross-coverage for store operations (ST, STI, STR)
+  - `control_cg` - Cross-coverage for control flow operations (BR, JMP)
+
+
+- **Updated all coverpoints:**
+  - Changed from using `t_cov.Instr_dout[15:12]` to `instruction[15:12]`
+  - Changed from numeric literals (e.g., `4'b0001`) to enum names (e.g., `ADD`)
+  - All coverpoints use enum names directly: `ADD`, `AND`, `NOT`, `LD`, `LDR`, `LDI`, `LEA`, `ST`, `STR`, `STI`, `BR`, `JMP`
+
+- **Updated write() function:**
+  ```systemverilog
+  virtual function void write (T t);
+    coverage_trans = t;
+    t_cov = t;
+    instruction = t.Instr_dout;  // Set instruction alias
+    imem_transaction_cg.sample();
+    add_and_ops_cg.sample();
+    not_cg.sample();
+    loads_cg.sample();
+    stores_cg.sample();
+    control_cg.sample();
+  endfunction
+  ```
+
+- **Added covergroup instantiation in new() function:**
+  ```systemverilog
+  function new(string name="", uvm_component parent=null);
+    super.new(name,parent);
+    imem_transaction_cg=new;
+    add_and_ops_cg=new;
+    not_cg=new;
+    loads_cg=new;
+    stores_cg=new;
+    control_cg=new;
+  endfunction
+  ```
+
+- **Added instance name setting in build_phase():**
+  ```systemverilog
+  function void build_phase(uvm_phase phase);
+    imem_transaction_cg.set_inst_name($sformatf("imem_transaction_cg_%s",get_full_name()));
+    add_and_ops_cg.set_inst_name($sformatf("add_and_ops_cg%s",get_full_name()));
+    not_cg.set_inst_name($sformatf("not_cg%s",get_full_name()));
+    loads_cg.set_inst_name($sformatf("loads_cg%s",get_full_name()));
+    stores_cg.set_inst_name($sformatf("stores_cg%s",get_full_name()));
+    control_cg.set_inst_name($sformatf("control_cg%s",get_full_name()));
+  endfunction
+  ```
+
+**Key Covergroup Details:**
+- All covergroups have `option.per_instance=1;` for proper instance-based coverage
+- All covergroups have `option.auto_bin_max=1024;`
+- Cross-coverage items defined for comprehensive instruction coverage:
+  - `cross_imm_alu_ops` - Immediate ADD/AND operations
+  - `cross_reg_alu_ops` - Register ADD/AND operations
+  - `cross_not_ops` - NOT operations
+  - `cross_ld_ldi_lea_ops` - LD, LDI, LEA operations
+  - `cross_ldr_ops` - LDR operations
+  - `cross_st_sti_ops` - ST, STI operations
+  - `cross_str_ops` - STR operations
+  - `cross_br_ops` - BR operations
+  - `cross_jmp_ops` - JMP operations
+
+---
+
+### 2. `/verification_ip/environment_packages/lc3_env_pkg/src/lc3_env_configuration.svh`
+
+**Changes Made:**
+- **Enabled coverage collection for imem agent:**
+  ```systemverilog
+  imem_agent_config.initialize( interface_activity[12], {environment_path,".imem_agent"}, interface_names[12]);
+  imem_agent_config.initiator_responder = RESPONDER;
+  imem_agent_config.has_coverage = 1;  // ← UNCOMMENTED THIS LINE
+  ```
+
+---
+
+### 3. `/project_benches/lc3/sim/testplan.xml`
+
+1. **Add, And immediate ops** - Link: `*add_and_ops_cg*::cross_imm_alu_ops`
+2. **Add, And register ops** - Link: `*add_and_ops_cg*::cross_reg_alu_ops`
+3. **NOT ops** - Link: `*not_cg*::cross_not_ops`
+4. **LD, LDI, LEA ops** - Link: `*loads_cg*::cross_ld_ldi_lea_ops`
+5. **LDR ops** - Link: `*loads_cg*::cross_ldr_ops`
+6. **ST, STI ops** - Link: `*stores_cg*::cross_st_sti_ops`
+7. **STR ops** - Link: `*stores_cg*::cross_str_ops`
+8. **BR ops** - Link: `*control_cg*::cross_br_ops`
+9. **JMP ops** - Link: `*control_cg*::cross_jmp_ops`
+

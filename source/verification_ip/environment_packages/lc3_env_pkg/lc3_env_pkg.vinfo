@@ -1,0 +1,11 @@
+@use $UVMF_HOME/uvmf_base_pkg/uvmf_base_pkg.vinfo
+@use $UVMF_VIP_LIBRARY_HOME/interface_packages/imem_pkg/imem_pkg.vinfo
+@use $UVMF_VIP_LIBRARY_HOME/interface_packages/dmem_pkg/dmem_pkg.vinfo
+@use $UVMF_VIP_LIBRARY_HOME/environment_packages/fetch_environment_pkg/fetch_environment_pkg.vinfo
+@use $UVMF_VIP_LIBRARY_HOME/environment_packages/decode_environment_pkg/decode_environment_pkg.vinfo
+@use $UVMF_VIP_LIBRARY_HOME/environment_packages/execute_environment_pkg/execute_environment_pkg.vinfo
+@use $UVMF_VIP_LIBRARY_HOME/environment_packages/writeback_environment_pkg/writeback_environment_pkg.vinfo
+@use $UVMF_VIP_LIBRARY_HOME/environment_packages/memaccess_environment_pkg/memaccess_environment_pkg.vinfo
+@use $UVMF_VIP_LIBRARY_HOME/environment_packages/control_environment_pkg/control_environment_pkg.vinfo
++incdir+@vinfodir
+lc3_env_pkg.sv

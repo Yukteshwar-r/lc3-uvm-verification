@@ -1,0 +1,19 @@
+uvmf:
+  environments:
+    "control":
+      imports:
+        - name: lc3_prediction_pkg
+      agents:
+        - { name: "control_in_agent", type: "control_in", initiator_responder: "INITIATOR" }
+        - { name: "control_out_agent", type: "control_out", initiator_responder: "RESPONDER" }
+      analysis_components:
+        - { name: "predictor", type: "control_predictor" }
+        - { name: "coverage", type: "control_coverage" }
+      scoreboards:
+        - { name: "scoreboard", sb_type: "uvmf_in_order_race_scoreboard", trans_type: "control_out_transaction" }
+      tlm_connections:
+        - { driver: "control_in_agent.monitored_ap",   receiver: "predictor.analysis_export" }
+        - { driver: "control_in_agent.monitored_ap",   receiver: "coverage.control_in_ae" }
+        - { driver: "control_out_agent.monitored_ap",  receiver: "scoreboard.actual_analysis_export" }
+        - { driver: "control_out_agent.monitored_ap",  receiver: "coverage.control_out_ae" }
+        - { driver: "predictor.analysis_port",         receiver: "scoreboard.expected_analysis_export" }

@@ -1,0 +1,87 @@
+uvmf:
+  interfaces:
+    imem:
+      clock: clk
+      reset: rst
+      reset_assertion_level: "True"
+      hdl_typedefs:
+        - name: instr_type_t
+          type: enum bit[3:0]{
+                  ADD =  4'b0001,
+                  AND =  4'b0101,
+                  NOT =  4'b1001,
+                  LD =   4'b0010,
+                  LDR =  4'b0110,
+                  LDI =  4'b1010,
+                  LEA =  4'b1110,
+                  ST  =  4'b0011,
+                  STR  = 4'b0111,
+                  STI  = 4'b1011,
+                  BR   = 4'b0000,
+                  JMP =  4'b1100
+                }      
+      ports:
+        - { name: PC,             reset_value: "'bz", width: "16", dir: input  }
+        - { name: instrmem_rd,    reset_value: "'bz", width: "1",  dir: input  }
+        - { name: Instr_dout,     reset_value: "'bz", width: "16", dir: output }
+        - { name: complete_instr, reset_value: "'bz", width: "1",  dir: output }
+      transaction_vars:
+        - { name: instr_type,    type: instr_type_t,     isrand: "True",  iscompare: "False" }
+        - { name: DR,            type: "bit [2:0]",      isrand: "True",  iscompare: "False" }
+        - { name: SR1,           type: "bit [2:0]",      isrand: "True",  iscompare: "False" }
+        - { name: SR2,           type: "bit [2:0]",      isrand: "True",  iscompare: "False" }
+        - { name: IMM5,          type: "bit [4:0]",      isrand: "True",  iscompare: "False" }
+        - { name: PCoffset9,     type: "bit [8:0]",      isrand: "True",  iscompare: "False" }
+        - { name: PCoffset6,     type: "bit [5:0]",      isrand: "True",  iscompare: "False" }
+        - { name: BaseR,         type: "bit [2:0]",      isrand: "True",  iscompare: "False" }
+        - { name: NZP,           type: "bit [2:0]",      isrand: "True",  iscompare: "False" }
+        - { name: PC,            type: "bit [15:0]",     isrand: "False", iscompare: "False" }
+        - { name: instrmem_rd,   type: "bit",            isrand: "False", iscompare: "False" }
+        - { name: Instr_dout,    type: "bit [15:0]",     isrand: "True",  iscompare: "False" }
+        - { name: complete_instr,type: "bit",            isrand: "False", iscompare: "False" }
+      transaction_constraints:
+        - name: "unique_c"
+          value: "{instr_type dist {
+                      ADD := 1, AND := 1, NOT := 1, LD := 1, LDR := 1,
+                      LDI := 1, LEA := 1, ST := 1, STR := 1, STI := 1,
+                      BR := 1, JMP := 1
+                    };}"
+        - name: "inst_selection"
+          value: "{(instr_type == ADD  ||
+                        instr_type == AND  ||
+                        instr_type == NOT) 
+                        -> Instr_dout[11:6] == {DR,SR1};
+
+                        (instr_type == LD   ||
+                        instr_type == LDR  ||
+                        instr_type == LDI  ||
+                        instr_type == LEA) -> Instr_dout[11:9] == {DR};
+
+                        (instr_type == ST   ||
+                        instr_type == STR  ||
+                        instr_type == STI)
+                        -> Instr_dout[11:9] == SR1;
+
+                        instr_type == BR -> Instr_dout[11:9] == NZP;
+                        instr_type == JMP -> Instr_dout[11:9] == 3'b000;}"
+        - name: "inst_selection_2"
+          value: "{(instr_type == ADD  ||
+                        instr_type == AND) -> Instr_dout[5:0] inside {{3'b000,SR2} , {1,IMM5}};
+                        instr_type == NOT -> Instr_dout[5:0] == 6'b111111;
+                        (
+                        instr_type == LD   ||
+                        instr_type == LDI  ||
+                        instr_type == LEA  ||
+                        instr_type == ST   ||
+                        instr_type == STI  ||
+                        instr_type == BR
+                        )   -> Instr_dout[8:0] == PCoffset9;
+
+                        (
+                            instr_type == LDR  ||
+                            instr_type == STR
+                        )  -> Instr_dout[8:0] == {BaseR,PCoffset6};
+
+                        instr_type == JMP -> Instr_dout[8:0] == {BaseR,5'b0};}"
+        - name: "opcode_match"
+          value: "{Instr_dout[15:12] == instr_type;}"

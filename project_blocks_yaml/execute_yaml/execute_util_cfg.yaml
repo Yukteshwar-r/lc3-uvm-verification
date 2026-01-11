@@ -1,0 +1,14 @@
+uvmf:
+  util_components:
+    "execute_predictor" :
+      type: "predictor"
+      analysis_exports :
+        - { name: "analysis_export", type: "execute_in_transaction" }
+      analysis_ports :
+        - { name: "analysis_port", type: "execute_out_transaction" }
+    "execute_coverage" :
+      type: "coverage"
+      analysis_exports:
+        - { name: "execute_in_ae",  type: "execute_in_transaction" }
+        - { name: "execute_out_ae", type: "execute_out_transaction" }
+        

@@ -1,0 +1,19 @@
+uvmf:
+  environments:
+    "memaccess":
+      imports:
+        - name: lc3_prediction_pkg
+      agents:
+        - { name: "memaccess_in_agent", type: "memaccess_in", initiator_responder: "INITIATOR" }
+        - { name: "memaccess_out_agent", type: "memaccess_out", initiator_responder: "RESPONDER" }
+      analysis_components:
+        - { name: "predictor", type: "memaccess_predictor" }
+        - { name: "coverage",  type: "memaccess_coverage"     }
+      scoreboards:
+        - { name: "scoreboard", sb_type: "uvmf_in_order_race_scoreboard", trans_type: "memaccess_out_transaction" }
+      tlm_connections:
+        - { driver: "memaccess_in_agent.monitored_ap",   receiver: "predictor.analysis_export" }
+        - { driver: "memaccess_in_agent.monitored_ap",   receiver: "coverage.memaccess_in_ae" }
+        - { driver: "memaccess_out_agent.monitored_ap",  receiver: "scoreboard.actual_analysis_export" }
+        - { driver: "memaccess_out_agent.monitored_ap",  receiver: "coverage.memaccess_out_ae" }
+        - { driver: "predictor.analysis_port",           receiver: "scoreboard.expected_analysis_export" }

@@ -1,0 +1,23 @@
+uvmf:
+  interfaces:
+    "memaccess_out":
+      clock: "clock"
+      reset: "reset"
+      reset_assertion_level: "True"
+      parameters:
+        - { name: MEMOUT_WIDTH,    type: int,           value: "16" }
+        - { name: MEM_DATA_WIDTH,  type: int,           value: "16" }
+        - { name: MEM_ADDR_WIDTH,  type: int,           value: "16" }
+      hdl_typedefs:
+        - { name: memout_t,        type: "bit [15:0]"         }
+        - { name: mem_word_t,      type: "bit [15:0]"         }
+      ports:
+        - { dir: input,            name: Data_addr,   reset_value: "'bz", width: "MEM_ADDR_WIDTH"   }
+        - { dir: input,            name: Data_din,    reset_value: "'bz", width: "MEM_DATA_WIDTH"   }
+        - { dir: input,            name: Data_rd,     reset_value: "'bz", width: "1"                }
+        - { dir: input,            name: memout,      reset_value: "'bz", width: "MEMOUT_WIDTH"     }
+      transaction_vars:
+        - { name: memout,          type: memout_t,    isrand: "False", iscompare: "True" }
+        - { name: Data_addr,       type: mem_word_t,  isrand: "False", iscompare: "True" }
+        - { name: Data_din,        type: mem_word_t,  isrand: "False", iscompare: "True" }
+        - { name: Data_rd,         type: bit,         isrand: "False", iscompare: "True" }

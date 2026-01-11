@@ -1,0 +1,65 @@
+uvmf:
+  interfaces:
+    decode_in:
+      clock: clock
+      config_constraints: []
+      config_vars: []
+      existing_library_component: 'True'
+      gen_inbound_streaming_driver: 'False'
+      hdl_pkg_parameters: []
+      hdl_typedefs: []
+      hvl_pkg_parameters: []
+      hvl_typedefs: []
+      parameters:
+      - name: DATA_WIDTH
+        type: int
+        value: '16'
+      - name: ADDR_WIDTH
+        type: int
+        value: '16'
+      ports:
+      - dir: output
+        name: Instr_dout
+        reset_value: 1'b0
+        width: DATA_WIDTH
+      - dir: output
+        name: npc_in
+        reset_value: 1'b0
+        width: ADDR_WIDTH
+      - dir: output
+        name: psr
+        reset_value: 3'b0
+        width: '3'
+      - dir: output
+        name: enable_decode
+        reset_value: 1'b0
+        width: '1'
+      reset: reset
+      reset_assertion_level: 'True'
+      transaction_constraints: []
+      transaction_vars:
+      - comment: ''
+        iscompare: 'True'
+        isrand: 'True'
+        name: Instr_dout
+        type: bit [DATA_WIDTH-1:0]
+        unpacked_dimension: ''
+      - comment: ''
+        iscompare: 'True'
+        isrand: 'True'
+        name: npc_in
+        type: bit [ADDR_WIDTH-1:0]
+        unpacked_dimension: ''
+      - comment: ''
+        iscompare: 'True'
+        isrand: 'True'
+        name: psr
+        type: bit [2:0]
+        unpacked_dimension: ''
+      - comment: ''
+        iscompare: 'True'
+        isrand: 'True'
+        name: enable_decode
+        type: bit
+        unpacked_dimension: ''
+      use_dpi_link: 'False'

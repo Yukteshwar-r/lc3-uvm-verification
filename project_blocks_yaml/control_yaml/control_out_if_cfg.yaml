@@ -1,0 +1,30 @@
+uvmf:
+  interfaces:
+    control_out:
+      clock: "clock"
+      reset: "reset"
+      reset_assertion_level: "True"
+      ports:
+        - { name: enable_updatePC,  dir: input, width: "1" }
+        - { name: enable_fetch,     dir: input, width: "1" }
+        - { name: enable_decode,    dir: input, width: "1" }
+        - { name: enable_execute,   dir: input, width: "1" }
+        - { name: enable_writeback, dir: input, width: "1" }
+        - { name: bypass_alu_1,     dir: input, width: "1" }
+        - { name: bypass_alu_2,     dir: input, width: "1" }
+        - { name: bypass_mem_1,     dir: input, width: "1" }
+        - { name: bypass_mem_2,     dir: input, width: "1" }
+        - { name: mem_state,        dir: input, width: "2" }
+        - { name: br_taken,         dir: input, width: "1" }
+      transaction_vars:
+        - { name: enable_updatePC,  type: "bit",      isrand: "False" }
+        - { name: enable_fetch,     type: "bit",      isrand: "False" }
+        - { name: enable_decode,    type: "bit",      isrand: "False" }
+        - { name: enable_execute,   type: "bit",      isrand: "False" }
+        - { name: enable_writeback, type: "bit",      isrand: "False" }
+        - { name: bypass_alu_1,     type: "bit",      isrand: "False" }
+        - { name: bypass_alu_2,     type: "bit",      isrand: "False" }
+        - { name: bypass_mem_1,     type: "bit",      isrand: "False" }
+        - { name: bypass_mem_2,     type: "bit",      isrand: "False" }
+        - { name: mem_state,        type: "bit[1:0]", isrand: "False" }
+        - { name: br_taken,         type: "bit",      isrand: "False" }
