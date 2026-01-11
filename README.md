@@ -25,19 +25,13 @@ The verification suite was developed in three progressive stages, transitioning 
 
 To run the final verification suite and generate merged coverage results, follow these steps in your simulation environment:
 
-### 1. Run Automated Regression
+### Run Automated Regression
 The primary execution method for the final project is the `regress.sh` script, which automates test execution and UCDB merging.
 
 ```
 cd source/project_benches/lc3/sim
 source regress.sh
 ```
-
-### 2. Manual Simulation & Reporting
-If manual intervention or specific reporting is required:
-* **Run a Single Simulation**: Use the `simulate` target within the Makefile to generate a `.ucdb` for a single run.
-* **Merge Coverage**: Combine individual simulation results and the verification plan using `vcover merge`.
-* **Generate HTML Report**: Produce a detailed HTML breakdown to visualize coverage closure.
 
 ## 📂 Repository Structure
 * **UVMF_2023.4_2/**: This directory contains the **UVMF Base Class Library**. It includes the standard code used to automate the creation of UVM components, ensuring that agents, environments, and tests follow a consistent, industry-standard structure.
